@@ -1,8 +1,8 @@
-# Dovra 1.3.1
+# Dovra 1.4.1
 
-A Chromium-based browser for authorized agent workflows and web testing. Windows x64; Chromium 158.0.8127.37.
+A Chromium-based browser for authorized agent workflows and web testing. Windows x64; Chromium 159.0.8154.34.
 
-This is the 1.3.1 release. The product display version is 1.3.1 and the engine underneath is Chromium 158.0.8127.37, so the binaries in this release differ from every earlier Dovra package, including 1.3.0 (published on 12 November 2026 on engine 158.0.8127.18) and the withdrawn 1.2.0. Packages of different versions must not be mixed in one directory and their files are not interchangeable.
+This is the 1.4.1 release. The product display version is 1.4.1 and the engine underneath is Chromium 159.0.8154.34, so the binaries in this release differ from every earlier Dovra package, including 1.3.1, 1.3.0 (published on 12 November 2026 on engine 158.0.8127.18) and the withdrawn 1.2.0. Packages of different versions must not be mixed in one directory and their files are not interchangeable.
 
 Read [QUICKSTART.md](QUICKSTART.md) before first use, [RELEASE-NOTES.md](RELEASE-NOTES.md) for tested scope and limitations, and the [Terms](https://dovra.dev/terms/) and [Privacy notice](https://dovra.dev/privacy/). The extracted browser ZIP also includes these notices in `legal/`. Use only systems you are authorized to access.
 
@@ -20,7 +20,7 @@ Use a separate profile when evaluating this version. Do not open an important ex
 
 ## Distribution
 
-Download the [Windows x64 portable ZIP](https://dl.dovra.dev/1.3.1/Dovra-1.3.1-win-x64-portable.zip) and compare its SHA-256 with [SHA256SUMS.txt](https://dl.dovra.dev/1.3.1/SHA256SUMS.txt). Browser ZIP SHA-256: `aab65b58c3ef12464dff1b7ab30452a8aedff8a8323b1572bc6f51fc72c7fa7b`. In the extracted browser ZIP, the browser is in `bin/` and `dovra_browser.exe` is the launcher. See [manifest.md](manifest.md) for core file identities and [SOURCE-MATERIALS.md](SOURCE-MATERIALS.md) for matching source and relinking materials. Optional Toolkit software is distributed separately. GitHub automatic repository archives are not browser packages or complete matching Chromium materials.
+Download the [Windows x64 portable ZIP](https://dl.dovra.dev/1.4.1/Dovra-1.4.1-win-x64-portable.zip) and compare its SHA-256 with [SHA256SUMS.txt](https://dl.dovra.dev/1.4.1/SHA256SUMS.txt). Browser ZIP SHA-256: `70b300c445bb61846a71de7e5ce12666fc41e540c37d375c0664938a0d085e42`. An optional [setup installer](https://dl.dovra.dev/1.4.1/Dovra-1.4.1-win-x64-setup.exe) is distributed from the same address and listed in the same checksum file; its SHA-256 is `2535b7389f57fd20e97a1a69ff8b51c015a6449d079bab197d96149b2f63a708`. In the extracted browser ZIP, the browser is in `bin/` and `dovra_browser.exe` is the launcher. See [manifest.md](manifest.md) for core file identities and [SOURCE-MATERIALS.md](SOURCE-MATERIALS.md) for matching source and relinking materials. Optional Toolkit software is distributed separately. GitHub automatic repository archives are not browser packages or complete matching Chromium materials.
 
 The [Terms](https://dovra.dev/terms/) and [Privacy notice](https://dovra.dev/privacy/) were adopted on 17 October 2026 and are the same documents the 1.2.0 package carried. Component licences retain their own scope. Report small, redacted reproductions with the exact version; never send credentials or complete profiles.
 
