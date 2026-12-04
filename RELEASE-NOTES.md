@@ -1,10 +1,10 @@
-# Dovra 1.4.1 release notes
+# Dovra 1.4.2 release notes
 
-Windows x64; Chromium 159.0.8154.34. This is the 1.4.1 release. The browser reports product version 1.4.1 on the 159 engine and identifies the version line as Dovra 1.4.1 (Chromium 159).
+Windows x64; Chromium 159.0.8154.59. This is the 1.4.2 release. The browser reports product version 1.4.2 on the 159 engine and identifies the version line as Dovra 1.4.2 (Chromium 159).
 
 ## Release history in this document
 
-1.2.0 was published on 22 October 2026 and withdrawn on 25 October 2026. It is no longer distributed, and its download addresses no longer resolve. The notes below therefore describe the whole sequence — 1.1.0, the release that was publicly downloadable before 1.2.0, then 1.2.0, then 1.3.0, then 1.3.1 — so that the history is complete without pointing at withdrawn files.
+1.2.0 was published on 22 October 2026 and withdrawn on 25 October 2026. It is no longer distributed, and its download addresses no longer resolve. The notes below therefore describe the whole sequence — 1.1.0, the release that was publicly downloadable before 1.2.0, then 1.2.0, then 1.3.0, then 1.3.1, then 1.4.1 — so that the history is complete without pointing at withdrawn files.
 
 ## Changes from 1.1.0 to 1.2.0
 
@@ -28,16 +28,17 @@ Windows x64; Chromium 159.0.8154.34. This is the 1.4.1 release. The browser repo
 - The Chromium engine moved from 158.0.8127.18 to 158.0.8127.37, a security update of the same 158 engine. The Dovra patch set was re-parented to the new engine source and the build configuration is unchanged apart from the engine and product versions.
 - The default settings and the legal documents are unchanged from 1.3.0.
 
-## Changes from 1.3.1 to 1.4.1
+## Changes from 1.4.1 to 1.4.2
 
-- The product display version moved from 1.3.1 to 1.4.1 for this engine upgrade. The dovra CLI protocol stays `dovra.cli` 1.0; there are no breaking changes.
-- The Chromium engine moved from 158.0.8127.37 to 159.0.8154.34. The Dovra patch set was ported to the 159 engine (159.0.8154.13) and re-parented to its security update (159.0.8154.34); the build configuration is unchanged apart from the engine and product versions.
-- Compared with the published 1.3.1 package, thirteen runtime files carry the 159.0.8154.34 engine, the engine version manifest is renamed, and the remaining runtime files are replaced by their 159-engine counterparts wherever the engine or the product version is embedded. The launcher, the legal documents and the component licence texts are byte for byte identical to the published 1.3.1 package.
-- The legal documents are unchanged from 1.3.1.
+- The product display version moved from 1.4.1 to 1.4.2. The dovra CLI protocol stays `dovra.cli` 1.0; there are no breaking changes.
+- The Chromium engine moved from 159.0.8154.34 to 159.0.8154.59, a security update of the same 159 engine (upstream stable-channel cumulative update). The Dovra patch set was re-parented to the new engine source; the build configuration is unchanged apart from the engine and product versions.
+- Two fixes ride with this release: the uninstaller no longer clears the Chrome RLZ values of an installed Google Chrome (report R-051); and external extension registry lookups are limited to the Dovra namespace instead of Google Chrome’s (report R-052).
+- Compared with the published 1.4.1 package, the engine version manifest is renamed and fifteen further runtime files are replaced by their 159.0.8154.59 counterparts; the five root documents, the two browser-directory documents and the NOTICE header carry this release’s wording. The remaining members are byte for byte identical to the published 1.4.1 package, including the launcher, the legal documents and the component licence texts.
+- The legal documents are unchanged from 1.4.1.
 
 ## Validation scope
 
-**Run on the 1.4.1 binaries.** The 1.4.1 build was compared with the 1.4.0 final package with identical parameters on both sides; the comparison found no unexplained difference across the 55 compared signals, and the single textual difference was attributed to NetLog session size. On the 1.4.1 binaries the following were exercised: launch and identity, the UA-CH version fields, the release gate for credits, legal files and telemetry, a 60-second network log, a direct network probe, the default search provider, the five basic Playwright operations, three File System Access frames and audio variation. Launch and identity, the UA-CH version fields and the release gate were repeated on a separate Windows 10 device, where the installed application was also started without headless mode, rendered its version page and closed cleanly, and a user-level install and uninstall of this engine was observed there. Other headed evidence carries from the 158 engine of the published 1.3.0 by review.
+**Run on the 1.4.2 binaries.** The 1.4.2 build was compared with the published 1.4.1 package with identical parameters on both sides; the comparison found zero verdict differences and zero unexplained differences across the 55 compared signals, and the three textual differences were attributed to measurement noise (NetLog session size, host headless WebGL adapter selection) that flips on both sides when re-run. On the 1.4.2 binaries the following were exercised: launch and identity, the UA-CH version fields, the release gate for credits, legal files and telemetry, a 60-second network log, a direct network probe, the default search provider, the five basic Playwright operations, three File System Access frames and audio variation. Launch and identity, and the release gate for credits, legal files and telemetry were repeated on a separate Windows 10 device on the portable package and on an installed instance, where the installed application was started without headless mode, rendered its version page and closed cleanly; the two fixed behaviours (R-051, R-052) were re-verified there, and a user-level install and uninstall of this engine was observed, with 1.4.1 successfully reinstalled afterwards. Other headed evidence carries from the 158 engine of the published 1.3.0 by review.
 
 **Carried from the previous engines.** The native-control matrix was not re-run on the 158 or 159 engines. It stands at 34 of 38 cases, adopted from direct, reviewed carry-forward and composed evidence on the 155 build of 1.2.0 — it is not 38 fresh runs on this pair. Core takeover, Human input, fresh authorization, stale-authorization rejection, disconnect handling and normal close have reviewed evidence from that build. Three virtual displays were checked at actual 100%, 150% and 200% Windows DPI settings on that build. The 53 selected configuration, profile, storage, controller and proxy regression cases were completed on that build as well. The four deferred scenarios are the same ones deferred at 1.2.0, with the same reasons: native context-menu paste, OS drag-and-drop, renderer-crash recovery, and manual input recovery after a safety-bar layout failure.
 

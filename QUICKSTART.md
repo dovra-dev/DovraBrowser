@@ -1,8 +1,8 @@
-# Dovra 1.4.1 quick start
+# Dovra 1.4.2 quick start
 
-Windows x64; Chromium 159.0.8154.34.
+Windows x64; Chromium 159.0.8154.59.
 
-1. Download [Dovra-1.4.1-win-x64-portable.zip](https://dl.dovra.dev/1.4.1/Dovra-1.4.1-win-x64-portable.zip) from the [official release](https://github.com/dovra-dev/DovraBrowser/releases/tag/v1.4.1) and compare its full SHA-256 with [SHA256SUMS.txt](https://dl.dovra.dev/1.4.1/SHA256SUMS.txt). The browser ZIP SHA-256 is `70b300c445bb61846a71de7e5ce12666fc41e540c37d375c0664938a0d085e42`. An optional [setup installer](https://dl.dovra.dev/1.4.1/Dovra-1.4.1-win-x64-setup.exe) is distributed from the same address and listed in the same checksum file; its SHA-256 is `2535b7389f57fd20e97a1a69ff8b51c015a6449d079bab197d96149b2f63a708`.
+1. Download [Dovra-1.4.2-win-x64-portable.zip](https://dl.dovra.dev/1.4.2/Dovra-1.4.2-win-x64-portable.zip) from the [official release](https://github.com/dovra-dev/DovraBrowser/releases/tag/v1.4.2) and compare its full SHA-256 with [SHA256SUMS.txt](https://dl.dovra.dev/1.4.2/SHA256SUMS.txt). The browser ZIP SHA-256 is `cbb0731dfe6c860f5c54df93aeb0e9e18a20581f1da1fc501a16ad895282e46f`. An optional [setup installer](https://dl.dovra.dev/1.4.2/Dovra-1.4.2-win-x64-setup.exe) is distributed from the same address and listed in the same checksum file; its SHA-256 is `a2083e57b8b5e734fdfedd1439cb2a7990a94c97bf93756e4083e9b239914b0d`.
 2. Extract into a new directory and keep the files together. Read the [README](README.md), [release notes](RELEASE-NOTES.md) and the extracted ZIP's `legal/` notices. The [Terms](https://dovra.dev/terms/) and [Privacy notice](https://dovra.dev/privacy/) are also on the project website.
 3. Run `dovra_browser.exe`. For an explicit separate evaluation profile, run the following in PowerShell from the extracted directory:
 
